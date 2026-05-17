@@ -1,0 +1,47 @@
+
+==================================================
+APEX PLANET TASK 1 - SUMMARY REPORT
+==================================================
+
+Original Dataset Shape:
+(9994, 24)
+
+Total Duplicate Rows Removed:
+0
+
+Total Missing Values After Cleaning:
+row_id           0
+order_id         0
+order_date       0
+ship_date        0
+ship_mode        0
+customer_id      0
+customer_name    0
+segment          0
+country          0
+city             0
+state            0
+postal_code      0
+region           0
+product_id       0
+category         0
+sub-category     0
+product_name     0
+sales            0
+quantity         0
+discount         0
+profit           0
+order_year       0
+order_month      0
+profit_margin    0
+dtype: int64
+
+Features Created:
+1. order_year
+2. order_month
+3. profit_margin
+
+Total Outliers Found:
+1167
+
+Dataset Successfully Cleaned and Transformed.
